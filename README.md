@@ -32,8 +32,8 @@ Then... Santa's secret room. 🎅
 
 - **Explore three painted 3D-style rooms** with a walking character, depth and shadows
 - **Funny conversations** with choices
-- - **A shop on every floor** (a vending machine, a talking fridge and a glitchy supply terminal) with five chaotic items each.
-- ** Fun Puzzles:** a sniffing Pocket Reindeer, a pudding recipe where order matters, a reboot mini-game where the instructions keep changing, and a security test where *everything* is suspicious
+- **A shop on every floor** (a vending machine, a talking fridge and a glitchy supply terminal) with five chaotic items each.
+- **gFun Puzzles:** a sniffing Pocket Reindeer, a pudding recipe where order matters, a reboot mini-game where the instructions keep changing, and a security test where *everything* is suspicious
 - **Peppermint judges your dessert names** out loud. Boring names get roasted.
 - **Characters argue with each other** in speech bubbles while you explore
 - **Hidden clues on every floor** that lead to the final question: **WHO IS SANTA?**
