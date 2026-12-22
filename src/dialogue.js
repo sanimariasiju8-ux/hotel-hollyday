@@ -5,7 +5,7 @@ import { textDelay } from './settings.js';
 
 // true = use the AI server when it is available.
 // false = never use AI (the game uses its own written replies everywhere).
-const USE_AI = true;
+const USE_AI = false;
 let aiDown = false; // set automatically if the AI server stops answering
 
 // Call the AI server, give up after 10 seconds
